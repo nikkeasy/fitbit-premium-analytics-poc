@@ -1,0 +1,6 @@
+.venv/
+auth/fitbit_tokens.json
+auth/.env
+data/raw_json/
+data/processed/
+charts/*.png
